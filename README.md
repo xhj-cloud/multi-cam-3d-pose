@@ -46,4 +46,4 @@ python run_pipeline.py
 
 ## License
 
-[MIT](LICENSE) © 2026 [xhj-cloud](https://github.com/xhj-cloud)
+[AGPL-3.0](LICENSE) © 2026 [xhj-cloud](https://github.com/xhj-cloud)
